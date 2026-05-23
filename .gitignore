@@ -1,8 +1,71 @@
-# Created by .ignore support plugin (hsz.mobi)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
+# Dependencies
+node_modules/
 
+# Logs
+*.log
 
-/.idea/*
-/sendmail.py
-/README
-node_modules
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Testing
+.coverage
+coverage/
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+```
