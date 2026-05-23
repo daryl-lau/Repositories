@@ -1,8 +1,0 @@
-{
-  "presets": [ //————>多个plugin 集合
-    "@babel/preset-env"
-  ],
-  "plugins": [
-    "@babel/plugin-transform-runtime"
-  ]
-}

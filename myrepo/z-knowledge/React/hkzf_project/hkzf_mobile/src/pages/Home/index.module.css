@@ -1,9 +1,0 @@
-.home {
-  margin-bottom: 50px;
-}
-
-.home :global(.am-tab-bar-bar) {
-  position: fixed;
-  bottom: 0;
-  z-index: 1;
-}
